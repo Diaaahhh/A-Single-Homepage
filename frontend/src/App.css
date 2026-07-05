@@ -1,0 +1,82 @@
+.{
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+body{
+  height: 100vh;
+  /* background-color: rgb(197, 197, 238); */
+}
+.restricted_area{
+/* background-color: red; */
+}
+
+.container{
+  /* background-color: aqua; */
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.logo img{
+  /* background-color: brown; */
+  display: block;
+  width: 70px;
+  height: auto;
+}
+
+.list ul{
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+.login_button{
+  background-color: rgb(213, 50, 50);
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+.inner_container{
+  /* background-color: aqua; */
+  width: 95%;
+  /* height: 100%; */
+  margin: 70px auto;
+  display: flex;
+}
+.column1{
+/* background-color: chartreuse; */
+width: 60%;
+}
+.column2{
+/* background-color: chocolate; */
+width: 40%;
+}
+.title{
+  font-size: 60px;
+  font-weight: 700;
+}
+.subtitle{
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.buttons{
+  display: flex;
+  gap: 90px;
+}
+.links{
+  display: flex;
+  margin-top: 15px;
+  /* margin-bottom: 55px; */
+  gap: 10px;
+}
+.links img{
+width: 30px;
+height: auto;
+}
+.column2 img{
+height: 100%;
+width: 100%;
+}
